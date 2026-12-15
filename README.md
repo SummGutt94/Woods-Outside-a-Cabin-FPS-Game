@@ -8,3 +8,8 @@ Some sound FX files grabbed from Pixabay from users SingularitysMarauder, PhatPh
 Made with Claude, Grok, Codex, ChatGPT, Qwen, and Ideogram.
 
 Credit to those above. 
+
+https://lostmediawiki.com/Left_4_Dead_2_%22The_Cabin_in_the_Woods%22_(lost_build_of_cancelled_movie_tie-in_DLC_campaign_for_first-person_horror_shooter_sequel;_2009-2010)
+
+https://www.youtube.com/watch?v=6O1ftu3k_iE
+
