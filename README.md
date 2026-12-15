@@ -13,3 +13,4 @@ https://lostmediawiki.com/Left_4_Dead_2_%22The_Cabin_in_the_Woods%22_(lost_build
 
 https://www.youtube.com/watch?v=6O1ftu3k_iE
 
+Look under github 'tags' then scroll to bottom to find the zip to download.
